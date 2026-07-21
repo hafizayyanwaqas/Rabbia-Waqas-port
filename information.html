@@ -1,0 +1,2004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Information About Rabbia Waqas - Digital Marketing Strategist, Meta Ads Specialist, Lead Generation Expert, and Performance Marketing Professional driving measurable business growth.">
+    <meta name="keywords" content="Rabbia Waqas, Digital Marketing, Meta Ads, Lead Generation, Performance Marketing, Social Media Marketing">
+    <meta name="author" content="Rabbia Waqas">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Information About Rabbia Waqas - Digital Marketing Expert">
+    <meta property="og:description" content="Discover how Rabbia Waqas drives measurable business growth through Meta advertising, lead generation, and performance marketing.">
+    <meta property="og:type" content="website">
+    <title>Information About Rabbia Waqas | Digital Marketing & Lead Generation Expert</title>
+
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <style>
+        /* ============================================
+   INFORMATION ABOUT RABBIA WAQAS
+   Premium Black & Gold Theme
+   ============================================ */
+
+/* ---------- CSS Custom Properties ---------- */
+:root {
+    --bg-primary: #050505;
+    --bg-secondary: #111111;
+    --gold: #D4AF37;
+    --gold-light: #FFD700;
+    --gold-dim: rgba(212, 175, 55, 0.15);
+    --gold-glow: rgba(212, 175, 55, 0.3);
+    --text-white: #FFFFFF;
+    --text-secondary: #CFCFCF;
+    --text-muted: #888888;
+    --glass-bg: rgba(17, 17, 17, 0.6);
+    --glass-border: rgba(212, 175, 55, 0.2);
+    --glass-shadow: rgba(212, 175, 55, 0.08);
+    --font: 'Poppins', sans-serif;
+    --radius: 16px;
+    --radius-sm: 8px;
+    --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ---------- Reset & Base ---------- */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font);
+    background: var(--bg-primary);
+    color: var(--text-secondary);
+    line-height: 1.8;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+    background: var(--gold);
+    color: var(--bg-primary);
+}
+
+a {
+    color: var(--gold);
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+a:hover {
+    color: var(--gold-light);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ---------- Reading Progress Bar ---------- */
+.progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
+    z-index: 10000;
+    transition: width 0.1s linear;
+    box-shadow: 0 0 10px var(--gold-glow), 0 0 20px rgba(212, 175, 55, 0.15);
+}
+
+/* ---------- Mouse Glow ---------- */
+.mouse-glow {
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.06) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 1;
+    transform: translate(-50%, -50%);
+    transition: opacity 0.3s ease;
+    opacity: 0;
+}
+
+.mouse-glow.active {
+    opacity: 1;
+}
+
+/* ---------- Particles Canvas ---------- */
+#particlesCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* ---------- Decorative Background Blobs ---------- */
+.bg-blob {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.4;
+}
+
+.blob-1 {
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.12), transparent 70%);
+    top: -100px;
+    right: -150px;
+    animation: blobFloat1 20s ease-in-out infinite;
+}
+
+.blob-2 {
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(255, 215, 0, 0.08), transparent 70%);
+    bottom: 20%;
+    left: -100px;
+    animation: blobFloat2 25s ease-in-out infinite;
+}
+
+.blob-3 {
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.1), transparent 70%);
+    top: 50%;
+    right: 10%;
+    animation: blobFloat3 18s ease-in-out infinite;
+}
+
+@keyframes blobFloat1 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(-50px, 80px) scale(1.1); }
+    66% { transform: translate(30px, -40px) scale(0.95); }
+}
+
+@keyframes blobFloat2 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(60px, -60px) scale(1.05); }
+    66% { transform: translate(-40px, 40px) scale(1.1); }
+}
+
+@keyframes blobFloat3 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(-70px, 50px) scale(1.15); }
+}
+
+/* ---------- Noise Texture Overlay ---------- */
+.noise-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 256px 256px;
+}
+
+/* ---------- NAVIGATION ---------- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9000;
+    padding: 1rem 0;
+    transition: all var(--transition);
+    background: transparent;
+}
+
+.navbar.scrolled {
+    background: rgba(5, 5, 5, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--glass-border);
+    padding: 0.6rem 0;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-white);
+    letter-spacing: 2px;
+    transition: transform var(--transition);
+}
+
+.nav-logo:hover {
+    transform: scale(1.05);
+    color: var(--text-white);
+}
+
+.logo-gold {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 0.3rem;
+}
+
+.nav-link {
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    font-weight: 500;
+    padding: 0.5rem 0.9rem;
+    border-radius: var(--radius-sm);
+    transition: all var(--transition);
+    position: relative;
+    letter-spacing: 0.3px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--gold);
+    background: var(--gold-dim);
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 16px;
+    height: 2px;
+    background: var(--gold);
+    border-radius: 2px;
+}
+
+/* Hamburger Toggle */
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 9999;
+}
+
+.hamburger-line {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: var(--gold);
+    border-radius: 2px;
+    transition: all var(--transition);
+}
+
+.nav-toggle.active .hamburger-line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.nav-toggle.active .hamburger-line:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+
+.nav-toggle.active .hamburger-line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 8rem 2rem 4rem;
+    background: linear-gradient(180deg, var(--bg-primary) 0%, rgba(17, 17, 17, 0.5) 50%, var(--bg-primary) 100%);
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hero-title {
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 900;
+    color: var(--text-white);
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    margin-bottom: 1.5rem;
+}
+
+/* Fade-in animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s ease forwards;
+    animation-delay: 0.2s;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Golden Divider */
+.golden-divider {
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), var(--gold-light), var(--gold), transparent);
+    margin: 0 auto 1.8rem;
+    position: relative;
+}
+
+.golden-divider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    background: var(--gold-light);
+    border-radius: 50%;
+    box-shadow: 0 0 12px var(--gold-glow), 0 0 24px rgba(255, 215, 0, 0.2);
+}
+
+/* Slide-up animation */
+.slide-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: slideUp 0.8s ease forwards;
+}
+
+.slide-up:nth-child(2) { animation-delay: 0.5s; }
+.slide-up:nth-child(3) { animation-delay: 0.8s; }
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-subtitle {
+    font-size: clamp(0.85rem, 1.8vw, 1.1rem);
+    color: var(--gold);
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+
+.hero-meta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.reading-time {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.reading-time i {
+    color: var(--gold);
+}
+
+/* Scroll Indicator */
+.hero-scroll-indicator {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards 1.5s;
+}
+
+.hero-scroll-indicator span {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--text-muted);
+}
+
+.scroll-line {
+    width: 1px;
+    height: 50px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+}
+
+@keyframes scrollPulse {
+    0%, 100% { opacity: 0.3; transform: scaleY(0.6); }
+    50% { opacity: 1; transform: scaleY(1); }
+}
+
+/* ---------- TABLE OF CONTENTS SIDEBAR ---------- */
+.toc-sidebar {
+    position: fixed;
+    left: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5000;
+    max-height: 70vh;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    opacity: 0;
+    transition: opacity var(--transition-slow);
+}
+
+.toc-sidebar::-webkit-scrollbar {
+    display: none;
+}
+
+.toc-sidebar.visible {
+    opacity: 1;
+}
+
+.toc-title {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+}
+
+.toc-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.toc-link {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    padding: 0.35rem 0.8rem;
+    border-left: 2px solid rgba(212, 175, 55, 0.15);
+    transition: all var(--transition);
+    white-space: nowrap;
+    max-width: 180px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    border-radius: 0 4px 4px 0;
+}
+
+.toc-link:hover {
+    color: var(--text-secondary);
+    border-left-color: var(--gold);
+    background: var(--gold-dim);
+}
+
+.toc-link.active {
+    color: var(--gold);
+    border-left-color: var(--gold);
+    background: var(--gold-dim);
+    font-weight: 600;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.main-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 2rem 4rem;
+}
+
+/* ---------- GLASS CARD ---------- */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 32px var(--glass-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+    transition: all var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Subtle golden shine on card top edge */
+.glass-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-glow), transparent);
+}
+
+.glass-card:hover {
+    border-color: rgba(212, 175, 55, 0.35);
+    box-shadow: 0 12px 48px rgba(212, 175, 55, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    transform: translateY(-3px);
+}
+
+/* ---------- SECTION HEADINGS (H2) ---------- */
+.section-heading {
+    font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+    font-weight: 800;
+    color: var(--text-white);
+    margin-bottom: 1.5rem;
+    padding-left: 1.2rem;
+    border-left: 3px solid var(--gold);
+    position: relative;
+    line-height: 1.35;
+}
+
+/* Golden underline for H2 */
+.section-heading::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+    margin-top: 0.8rem;
+    margin-left: 1.2rem;
+}
+
+.heading-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: var(--gold-dim);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    margin-right: 0.8rem;
+    font-size: 0.9rem;
+    color: var(--gold);
+    vertical-align: middle;
+}
+
+/* ---------- SUB-HEADINGS (H3) ---------- */
+.sub-heading {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-white);
+    margin: 2rem 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.sub-icon {
+    color: var(--gold);
+    font-size: 0.85rem;
+    flex-shrink: 0;
+}
+
+/* ---------- SUB-SUB-HEADING (H4) ---------- */
+.sub-sub-heading {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin: 1.5rem 0 0.8rem;
+    padding-left: 0.8rem;
+    border-left: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+/* ---------- PARAGRAPHS ---------- */
+.glass-card p {
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+    line-height: 1.85;
+    color: var(--text-secondary);
+    max-width: 100%;
+    text-align: left;
+}
+
+.glass-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* Gold highlighted text */
+.gold-text {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+/* ---------- GOLD LIST ---------- */
+.gold-list {
+    list-style: none;
+    margin: 1rem 0 1.5rem;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+}
+
+.gold-list li {
+    position: relative;
+    padding-left: 1.8rem;
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: var(--text-secondary);
+    transition: color var(--transition);
+}
+
+.gold-list li::before {
+    content: '\f00c';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--gold);
+    font-size: 0.7rem;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gold-dim);
+    border-radius: 4px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.gold-list li:hover {
+    color: var(--text-white);
+}
+
+/* Two-column list for larger screens */
+@media (min-width: 640px) {
+    .gold-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.6rem 1.5rem;
+    }
+}
+
+/* ---------- COMPETENCY GRID ---------- */
+.competency-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.competency-item {
+    background: rgba(212, 175, 55, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    border-radius: var(--radius-sm);
+    padding: 1.5rem;
+    transition: all var(--transition);
+}
+
+.competency-item:hover {
+    background: rgba(212, 175, 55, 0.06);
+    border-color: rgba(212, 175, 55, 0.25);
+    transform: translateY(-2px);
+}
+
+.comp-icon {
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+}
+
+.competency-item .sub-heading {
+    margin-top: 0;
+    margin-bottom: 0.8rem;
+    font-size: 1.05rem;
+}
+
+.competency-item .gold-list {
+    margin-bottom: 0;
+}
+
+@media (min-width: 640px) {
+    .competency-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .competency-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .competency-item:last-child {
+        grid-column: 2 / 4;
+    }
+}
+
+/* ---------- SCROLL REVEAL ANIMATIONS ---------- */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.scroll-reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered reveal for children */
+.scroll-reveal:nth-child(2) { transition-delay: 0.1s; }
+.scroll-reveal:nth-child(3) { transition-delay: 0.2s; }
+.scroll-reveal:nth-child(4) { transition-delay: 0.3s; }
+.scroll-reveal:nth-child(5) { transition-delay: 0.4s; }
+
+/* ---------- BACK TO TOP BUTTON ---------- */
+.back-to-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--bg-primary);
+    border: none;
+    border-radius: 50%;
+    font-size: 1rem;
+    cursor: pointer;
+    z-index: 8000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px) scale(0.8);
+    transition: all var(--transition);
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+.back-to-top:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 8px 30px rgba(212, 175, 55, 0.45);
+}
+
+.back-to-top:active {
+    transform: scale(0.95);
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+    position: relative;
+    z-index: 2;
+    background: var(--bg-primary);
+    padding: 0 2rem 2.5rem;
+}
+
+.footer-divider {
+    max-width: 900px;
+    margin: 0 auto 2rem;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-copy {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+}
+
+.footer-credits {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .toc-sidebar {
+        display: none;
+    }
+
+    .main-content {
+        max-width: 100%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .nav-toggle {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background: rgba(5, 5, 5, 0.97);
+        backdrop-filter: blur(30px);
+        -webkit-backdrop-filter: blur(30px);
+        flex-direction: column;
+        padding: 5rem 2rem 2rem;
+        gap: 0.3rem;
+        transition: right var(--transition);
+        border-left: 1px solid var(--glass-border);
+        overflow-y: auto;
+    }
+
+    .nav-menu.open {
+        right: 0;
+    }
+
+    .nav-link {
+        font-size: 0.9rem;
+        padding: 0.7rem 1rem;
+        border-radius: var(--radius-sm);
+    }
+
+    .hero {
+        padding: 7rem 1.5rem 3rem;
+        min-height: 90vh;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.75rem;
+        letter-spacing: 1px;
+    }
+
+    .main-content {
+        padding: 0 1rem 3rem;
+    }
+
+    .glass-card {
+        padding: 1.8rem 1.3rem;
+        border-radius: 12px;
+    }
+
+    .section-heading {
+        font-size: 1.3rem;
+        padding-left: 1rem;
+    }
+
+    .section-heading::after {
+        margin-left: 1rem;
+    }
+
+    .heading-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 0.75rem;
+        margin-right: 0.6rem;
+    }
+
+    .sub-heading {
+        font-size: 1.05rem;
+    }
+
+    .gold-list {
+        grid-template-columns: 1fr;
+    }
+
+    .competency-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .competency-item:last-child {
+        grid-column: auto;
+    }
+
+    .back-to-top {
+        bottom: 1.5rem;
+        right: 1.5rem;
+        width: 42px;
+        height: 42px;
+        font-size: 0.9rem;
+    }
+
+    .mouse-glow {
+        display: none;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 400px) {
+    .hero-title {
+        font-size: 1.7rem;
+    }
+
+    .glass-card {
+        padding: 1.4rem 1rem;
+    }
+
+    .section-heading {
+        font-size: 1.15rem;
+    }
+}
+
+/* ---------- ACCESSIBILITY ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .scroll-reveal {
+        opacity: 1;
+        transform: none;
+    }
+
+    .fade-in,
+    .slide-up {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* Focus Visible for Keyboard Navigation */
+*:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+}
+
+/* ---------- PRINT STYLES ---------- */
+@media print {
+    .navbar,
+    .toc-sidebar,
+    .back-to-top,
+    .progress-bar,
+    .mouse-glow,
+    #particlesCanvas,
+    .bg-blob,
+    .noise-overlay,
+    .hero-scroll-indicator {
+        display: none !important;
+    }
+
+    body {
+        background: #fff;
+        color: #000;
+    }
+
+    .glass-card {
+        background: #fff;
+        border: 1px solid #ddd;
+        box-shadow: none;
+    }
+
+    .section-heading,
+    .sub-heading {
+        color: #000;
+    }
+
+    .gold-list li::before {
+        color: #D4AF37;
+        background: none;
+        border: none;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+    <!-- Mouse Glow Effect -->
+    <div class="mouse-glow" id="mouseGlow" aria-hidden="true"></div>
+
+    <!-- Floating Particles Canvas -->
+    <canvas id="particlesCanvas" aria-hidden="true"></canvas>
+
+    <!-- Decorative Background Blobs -->
+    <div class="bg-blob blob-1" aria-hidden="true"></div>
+    <div class="bg-blob blob-2" aria-hidden="true"></div>
+    <div class="bg-blob blob-3" aria-hidden="true"></div>
+
+    <!-- Background Noise Texture Overlay -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-gold">RW</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu" role="menubar">
+                <li role="none"><a href="file:///C:/Users/Student%20Account/3D%20Objects/rabbia/ultra%20.html#" class="nav-link active" role="menuitem">Home</a></li>
+   
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ========== TABLE OF CONTENTS (Sidebar) ========== -->
+    <aside class="toc-sidebar" id="tocSidebar" aria-label="Table of Contents">
+        <div class="toc-title"><i class="fa-solid fa-list"></i> Contents</div>
+        <ul class="toc-list" id="tocList">
+            <!-- Populated by JavaScript -->
+        </ul>
+    </aside>
+
+    <!-- ========== HERO SECTION ========== -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Information About Rabbia Waqas</h1>
+            <div class="golden-divider slide-up"></div>
+            <p class="hero-subtitle slide-up">
+                Digital Marketing Strategist &bull; Meta Ads Specialist &bull; Lead Generation Expert &bull; Performance Marketing Professional
+            </p>
+            <div class="hero-meta slide-up">
+                <span class="reading-time" id="readingTime"><i class="fa-solid fa-book-open"></i> Estimated Reading Time: Calculating...</span>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator" aria-hidden="true">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main class="main-content" id="mainContent">
+
+        <!-- Article Intro -->
+        <section class="article-section" id="article-intro">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading" id="expertise">
+                    <span class="heading-icon"><i class="fa-solid fa-rocket"></i></span>
+                    Rabbia Waqas: Digital Marketing & Lead Generation Expert Driving Measurable Business Growth
+                </h2>
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-arrow-trend-up"></i></span>
+                    Turning Leads into Customers: Boosting Business Growth with Digital Marketing Expertise
+                </h3>
+                <p>In the modern business world, companies need to do more than just get their message out there — they need to get it to the right people in order to maximize their impact. Rabbia Waqas is a Digital Marketing Strategist with a proven track record of helping businesses scale through Meta advertising, lead generation, social media marketing, and performance marketing. With years of experience under her belt, she has worked across a variety of industries to help companies get the most out of their marketing spend.</p>
+            </div>
+        </section>
+
+        <!-- Professional Highlights -->
+        <section class="article-section" id="professional-highlights">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading">
+                    <span class="heading-icon"><i class="fa-solid fa-briefcase"></i></span>
+                    Professional Highlights
+                </h2>
+                <p>Rabbia has a wealth of experience in developing marketing strategies that drive leads to businesses through careful audience targeting, compelling ad creatives, and strategic campaign management. She has worked extensively in the fields of:</p>
+
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-chart-line"></i></span>
+                    Digital Marketing & Performance Marketing Skills
+                </h3>
+                <ul class="gold-list">
+                    <li>Meta Ads (Facebook & Instagram Advertising)</li>
+                    <li>Lead Generation</li>
+                    <li>Performance Marketing</li>
+                    <li>Social Media Marketing</li>
+                    <li>Content Strategy</li>
+                    <li>Brand Growth</li>
+                    <li>Audience Research</li>
+                    <li>Funnel Development</li>
+                    <li>Campaign Analytics</li>
+                    <li>Conversion Rate Optimization</li>
+                    <li>SEO Copywriting</li>
+                    <li>Email Marketing</li>
+                    <li>Google Analytics</li>
+                    <li>Canva Creative Design</li>
+                    <li>Influencer Marketing</li>
+                    <li>Community Management</li>
+                </ul>
+                <p>She uses her analytical and creative skills to drive real business growth rather than chasing vanity metrics.</p>
+            </div>
+        </section>
+
+        <!-- Lead Generation Expertise -->
+        <section class="article-section" id="lead-generation">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading">
+                    <span class="heading-icon"><i class="fa-solid fa-bullseye"></i></span>
+                    Lead Generation Expertise
+                </h2>
+                <p>One of Rabbia's key areas of expertise is driving qualified leads to businesses. Rather than simply focusing on volume, she focuses on helping companies generate leads that have a much higher likelihood of converting into paying customers.</p>
+
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-filter"></i></span>
+                    Lead Generation Services
+                </h3>
+                <ul class="gold-list">
+                    <li>Audience research</li>
+                    <li>Interest targeting</li>
+                    <li>Custom audiences</li>
+                    <li>Lookalike audiences</li>
+                    <li>Facebook lead ads</li>
+                    <li>Instagram lead campaigns</li>
+                    <li>Sales funnel development</li>
+                    <li>Landing page strategy</li>
+                    <li>Retargeting campaigns</li>
+                    <li>Conversion rate optimization</li>
+                    <li>Performance analysis</li>
+                    <li>A/B testing</li>
+                </ul>
+                <p>By carefully targeting her audience and optimizing her campaigns, she is able to help businesses get the most out of their ad spend while maximizing the number of qualified leads they receive.</p>
+            </div>
+        </section>
+
+        <!-- Meta Advertising Specialist -->
+        <section class="article-section" id="meta-ads">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading">
+                    <span class="heading-icon"><i class="fa-brands fa-meta"></i></span>
+                    Meta Advertising Specialist
+                </h2>
+                <p>Meta ads are one of the most powerful tools for acquiring new customers, but they require a careful approach in order to get good results. Rabbia has extensive experience in managing a variety of different ad campaigns.</p>
+
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-rectangle-ad"></i></span>
+                    Types of Meta Advertising Campaigns
+                </h3>
+                <ul class="gold-list">
+                    <li>Lead generation campaigns</li>
+                    <li>Brand awareness campaigns</li>
+                    <li>Engagement campaigns</li>
+                    <li>Conversion campaigns</li>
+                    <li>Traffic campaigns</li>
+                    <li>Retargeting campaigns</li>
+                    <li>Catalog sales campaigns</li>
+                </ul>
+
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-sliders"></i></span>
+                    Campaign Management Expertise
+                </h3>
+                <ul class="gold-list">
+                    <li>Campaign planning</li>
+                    <li>Audience targeting</li>
+                    <li>Ad creative testing</li>
+                    <li>Budget optimization</li>
+                    <li>Ad copywriting</li>
+                    <li>Performance analysis</li>
+                    <li>Campaign scaling</li>
+                </ul>
+
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-gears"></i></span>
+                    Campaign Optimization Skills
+                </h3>
+                <ul class="gold-list">
+                    <li>Improving click-through rates</li>
+                    <li>Lowering cost per lead</li>
+                    <li>Improving ROAS</li>
+                    <li>Maximizing conversions</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Industries Served -->
+        <section class="article-section" id="industries">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading">
+                    <span class="heading-icon"><i class="fa-solid fa-building"></i></span>
+                    Industries Served
+                </h2>
+                <p>Rabbia has worked in a variety of different industries, giving her a deep understanding of the unique needs of different business owners.</p>
+
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-industry"></i></span>
+                    Industries
+                </h3>
+                <ul class="gold-list">
+                    <li>Real Estate</li>
+                    <li>E-Commerce</li>
+                    <li>Food & Beverage</li>
+                    <li>Perfume & Lifestyle</li>
+                    <li>Fashion</li>
+                    <li>Personal Branding</li>
+                </ul>
+                <p>This experience has allowed her to develop nuanced approaches to marketing that take into account the unique needs of different industries.</p>
+            </div>
+        </section>
+
+        <!-- Professional Experience -->
+        <section class="article-section" id="experience">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading">
+                    <span class="heading-icon"><i class="fa-solid fa-user-tie"></i></span>
+                    Professional Experience
+                </h2>
+
+                <!-- Strategy Manager -->
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-chess-queen"></i></span>
+                    Strategy Manager
+                </h3>
+                <p>As a Strategy Manager, Rabbia was responsible for managing the end-to-end digital marketing strategy for a growing real estate and e-commerce company.</p>
+
+                <h4 class="sub-sub-heading">Key Responsibilities</h4>
+                <ul class="gold-list">
+                    <li>End-to-end digital strategy</li>
+                    <li>Meta advertising management</li>
+                    <li>Brand development</li>
+                    <li>Content planning</li>
+                    <li>Campaign optimization</li>
+                    <li>Audience targeting</li>
+                    <li>Marketing analytics</li>
+                    <li>Cross-functional collaboration</li>
+                    <li>Performance reporting</li>
+                </ul>
+                <p>She was able to drive a <strong class="gold-text">45% increase in page engagement</strong> while also boosting qualified lead generation by <strong class="gold-text">60%</strong>. Through careful audience targeting and optimization, she was able to reduce wasted ad spend while also improving click-through rates by <strong class="gold-text">25%</strong> and lowering the cost per lead.</p>
+
+                <!-- Marketing Management -->
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-bullhorn"></i></span>
+                    Marketing Management Experience
+                </h3>
+                <p>As a Marketing Manager for a lifestyle and perfume brand, Rabbia was able to develop a social media strategy that drove impressive engagement and sales growth for the company.</p>
+
+                <h4 class="sub-sub-heading">Key Responsibilities</h4>
+                <ul class="gold-list">
+                    <li>Brand positioning</li>
+                    <li>Social media strategy</li>
+                    <li>Influencer marketing</li>
+                    <li>Campaign management</li>
+                    <li>Meta advertising</li>
+                    <li>Content planning</li>
+                    <li>Competitor analysis</li>
+                    <li>Campaign optimization</li>
+                </ul>
+                <p>The marketing efforts drove a <strong class="gold-text">35% increase in social media audience</strong> while also driving significant sales growth through targeted Meta advertising campaigns.</p>
+
+                <!-- Digital Marketing Consulting -->
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-handshake"></i></span>
+                    Digital Marketing Consulting
+                </h3>
+                <p>As a Digital Marketing Consultant, Rabbia has worked with a variety of different companies to help them improve their marketing efforts.</p>
+
+                <h4 class="sub-sub-heading">Consulting Services</h4>
+                <ul class="gold-list">
+                    <li>Social media management</li>
+                    <li>Lead generation</li>
+                    <li>Paid advertising</li>
+                    <li>Content marketing</li>
+                    <li>Creative strategy</li>
+                    <li>Campaign reporting</li>
+                    <li>Marketing analytics</li>
+                    <li>Canva-based graphic design</li>
+                </ul>
+                <p>She has worked with companies from a variety of different industries, including real estate, fashion, food & beverage, and e-commerce, to help them improve their marketing efforts.</p>
+            </div>
+        </section>
+
+        <!-- Core Competencies / Skills -->
+        <section class="article-section" id="skills">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading">
+                    <span class="heading-icon"><i class="fa-solid fa-star"></i></span>
+                    Core Competencies
+                </h2>
+
+                <div class="competency-grid">
+                    <div class="competency-item scroll-reveal">
+                        <div class="comp-icon"><i class="fa-solid fa-globe"></i></div>
+                        <h3 class="sub-heading">
+                            <span class="sub-icon"><i class="fa-solid fa-digital-tachograph"></i></span>
+                            Digital Marketing
+                        </h3>
+                        <ul class="gold-list">
+                            <li>Digital Marketing Strategy</li>
+                            <li>Performance Marketing</li>
+                            <li>Brand Development</li>
+                            <li>Marketing Planning</li>
+                            <li>Campaign Management</li>
+                        </ul>
+                    </div>
+
+                    <div class="competency-item scroll-reveal">
+                        <div class="comp-icon"><i class="fa-solid fa-magnet"></i></div>
+                        <h3 class="sub-heading">
+                            <span class="sub-icon"><i class="fa-solid fa-crosshairs"></i></span>
+                            Lead Generation
+                        </h3>
+                        <ul class="gold-list">
+                            <li>Facebook Lead Ads</li>
+                            <li>Audience Targeting</li>
+                            <li>Funnel Building</li>
+                            <li>Retargeting</li>
+                            <li>Conversion Optimization</li>
+                        </ul>
+                    </div>
+
+                    <div class="competency-item scroll-reveal">
+                        <div class="comp-icon"><i class="fa-solid fa-share-nodes"></i></div>
+                        <h3 class="sub-heading">
+                            <span class="sub-icon"><i class="fa-solid fa-hashtag"></i></span>
+                            Social Media Marketing
+                        </h3>
+                        <ul class="gold-list">
+                            <li>Instagram Marketing</li>
+                            <li>Facebook Marketing</li>
+                            <li>Organic Growth</li>
+                            <li>Community Management</li>
+                            <li>Content Planning</li>
+                        </ul>
+                    </div>
+
+                    <div class="competency-item scroll-reveal">
+                        <div class="comp-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                        <h3 class="sub-heading">
+                            <span class="sub-icon"><i class="fa-solid fa-palette"></i></span>
+                            Content & Creative
+                        </h3>
+                        <ul class="gold-list">
+                            <li>SEO Copywriting</li>
+                            <li>Ad Copy</li>
+                            <li>Storytelling</li>
+                            <li>Visual Branding</li>
+                            <li>Canva Design</li>
+                        </ul>
+                    </div>
+
+                    <div class="competency-item scroll-reveal">
+                        <div class="comp-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        <h3 class="sub-heading">
+                            <span class="sub-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></span>
+                            Marketing Analytics
+                        </h3>
+                        <ul class="gold-list">
+                            <li>Meta Business Suite</li>
+                            <li>Facebook Ads Manager</li>
+                            <li>Google Analytics</li>
+                            <li>Campaign Reporting</li>
+                            <li>KPI Tracking</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="article-section" id="certifications">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading">
+                    <span class="heading-icon"><i class="fa-solid fa-certificate"></i></span>
+                    Certifications & Continuous Learning
+                </h2>
+                <p>Rabbia has a number of different certifications in marketing, analytics, and content creation.</p>
+
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-award"></i></span>
+                    Professional Certifications
+                </h3>
+                <ul class="gold-list">
+                    <li>Meta Blueprint</li>
+                    <li>Google Analytics for Beginners</li>
+                    <li>Social Media Marketing Professional Certificate</li>
+                    <li>Digital Marketing Fundamentals</li>
+                    <li>Content Marketing Certification</li>
+                    <li>Canva Design School</li>
+                </ul>
+                <p>These certifications, combined with her years of industry experience, have allowed her to develop a deep understanding of the marketing field.</p>
+            </div>
+        </section>
+
+        <!-- Marketing Trends -->
+        <section class="article-section" id="trends">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading">
+                    <span class="heading-icon"><i class="fa-solid fa-chart-line"></i></span>
+                    Latest Digital Marketing Trends
+                </h2>
+                <p>The digital marketing space is constantly evolving, and successful marketers need to keep up with the latest trends in order to stay ahead of the curve.</p>
+
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-lightbulb"></i></span>
+                    Emerging Marketing Trends
+                </h3>
+                <ul class="gold-list">
+                    <li>AI-powered optimization</li>
+                    <li>First-party data</li>
+                    <li>Audience segmentation</li>
+                    <li>Short-form video advertising</li>
+                    <li>Hyper-personalization</li>
+                    <li>Creative-first Meta advertising</li>
+                    <li>Conversion page optimization</li>
+                    <li>Automated lead nurturing</li>
+                    <li>Marketing analytics and attribution</li>
+                    <li>Continuous A/B testing</li>
+                </ul>
+                <p>By combining compelling creative content with intelligent audience targeting and analytics, marketers can drive much better results from their campaigns.</p>
+
+                <h2 class="section-heading" style="margin-top: 2.5rem;">
+                    <span class="heading-icon"><i class="fa-solid fa-forward"></i></span>
+                    Why Performance Marketing is the Future
+                </h2>
+                <p>More and more companies are realizing the importance of performance marketing to drive leads and sales for their business.</p>
+
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-check-double"></i></span>
+                    Benefits of Performance Marketing
+                </h3>
+                <ul class="gold-list">
+                    <li>Higher quality leads</li>
+                    <li>Better ROI</li>
+                    <li>Lower cost per acquisition</li>
+                    <li>Wider-scale advertising</li>
+                    <li>More data-driven approaches</li>
+                    <li>Continuous optimization</li>
+                    <li>Faster business growth</li>
+                    <li>Measurable results</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="article-section" id="projects">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading">
+                    <span class="heading-icon"><i class="fa-solid fa-folder-open"></i></span>
+                    Projects & Marketing Impact
+                </h2>
+                <p>Throughout her career, Rabbia has been involved in a variety of different marketing projects.</p>
+
+                <h3 class="sub-heading">
+                    <span class="sub-icon"><i class="fa-solid fa-diagram-project"></i></span>
+                    Key Projects
+                </h3>
+                <ul class="gold-list">
+                    <li>Real estate lead generation</li>
+                    <li>E-commerce growth campaigns</li>
+                    <li>Social media brand building</li>
+                    <li>Influencer marketing campaigns</li>
+                    <li>Meta advertising optimization</li>
+                    <li>Organic social media growth</li>
+                    <li>Performance marketing reporting</li>
+                    <li>Audience targeting strategies</li>
+                    <li>Campaign analytics and optimization</li>
+                    <li>Content marketing strategies</li>
+                </ul>
+                <p>She has worked in a variety of different industries, always focusing on driving measurable business growth through performance marketing.</p>
+            </div>
+        </section>
+
+        <!-- Final Thoughts / Contact -->
+        <section class="article-section" id="contact">
+            <div class="glass-card scroll-reveal">
+                <h2 class="section-heading">
+                    <span class="heading-icon"><i class="fa-solid fa-rocket"></i></span>
+                    Final Thoughts
+                </h2>
+                <p>Rabbia Waqas is a performance marketing expert who can help your business get the most out of its marketing spend. With her strategic approach, creative flair, and analytical expertise, she has helped businesses across a variety of industries to drive real business growth. From real estate to e-commerce to lifestyle brands, she has the skills and experience to help you achieve your marketing goals. Her deep understanding of Meta advertising, lead generation, social media marketing, and campaign analytics makes her one of the most valuable marketing professionals in the industry.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== BACK TO TOP BUTTON ========== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-divider"></div>
+        <div class="footer-content">
+            <p class="footer-copy">&copy; Information About Rabbia Waqas</p>
+            <p class="footer-credits">Designed with HTML &bull; CSS &bull; JavaScript</p>
+        </div>
+    </footer>
+
+    <!-- Main Script -->
+    <script>
+        /* ============================================
+   INFORMATION ABOUT RABBIA WAQAS
+   Main JavaScript - Animations, Interactions
+   ============================================ */
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    // ========== READING TIME CALCULATION ==========
+    const calculateReadingTime = () => {
+        const mainContent = document.getElementById('mainContent');
+        if (!mainContent) return;
+
+        const text = mainContent.innerText || mainContent.textContent;
+        // Average reading speed: ~200 words per minute
+        const wordsPerMinute = 200;
+        const wordCount = text.trim().split(/\s+/).length;
+        const minutes = Math.ceil(wordCount / wordsPerMinute);
+
+        const readingTimeEl = document.getElementById('readingTime');
+        if (readingTimeEl) {
+            readingTimeEl.innerHTML = `<i class="fa-solid fa-book-open"></i> Estimated Reading Time: ${minutes} min read`;
+        }
+    };
+    calculateReadingTime();
+
+
+    // ========== READING PROGRESS BAR ==========
+    const progressBar = document.getElementById('progressBar');
+
+    const updateProgressBar = () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        progressBar.style.width = `${Math.min(progress, 100)}%`;
+    };
+
+
+    // ========== NAVBAR SCROLL EFFECT ==========
+    const navbar = document.getElementById('navbar');
+    let lastScroll = 0;
+
+    const handleNavbarScroll = () => {
+        const currentScroll = window.scrollY;
+
+        if (currentScroll > 60) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+
+        lastScroll = currentScroll;
+    };
+
+
+    // ========== MOBILE NAV TOGGLE ==========
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    navToggle.addEventListener('click', () => {
+        const isOpen = navMenu.classList.toggle('open');
+        navToggle.classList.toggle('active');
+        navToggle.setAttribute('aria-expanded', isOpen);
+
+        // Prevent body scroll when menu is open
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+
+    // Close menu when a link is clicked
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            navMenu.classList.remove('open');
+            navToggle.classList.remove('active');
+            navToggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        });
+    });
+
+    // Close menu on outside click
+    document.addEventListener('click', (e) => {
+        if (!navToggle.contains(e.target) && !navMenu.contains(e.target)) {
+            navMenu.classList.remove('open');
+            navToggle.classList.remove('active');
+            navToggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+    });
+
+
+    // ========== ACTIVE NAV LINK ON SCROLL ==========
+    const sections = document.querySelectorAll('.article-section, .hero');
+    const allNavLinks = document.querySelectorAll('.nav-link');
+
+    const updateActiveNav = () => {
+        const scrollPos = window.scrollY + 120;
+
+        sections.forEach(section => {
+            const top = section.offsetTop;
+            const height = section.offsetHeight;
+            const id = section.getAttribute('id');
+
+            if (scrollPos >= top && scrollPos < top + height) {
+                allNavLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${id}`) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+        });
+
+        // If at the very top, activate Home
+        if (window.scrollY < 200) {
+            allNavLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#home') {
+                    link.classList.add('active');
+                }
+            });
+        }
+    };
+
+
+    // ========== TABLE OF CONTENTS ==========
+    const tocSidebar = document.getElementById('tocSidebar');
+    const tocList = document.getElementById('tocList');
+    const headings = document.querySelectorAll('.section-heading');
+
+    // Build TOC from H2 headings
+    const buildTOC = () => {
+        headings.forEach(heading => {
+            const id = heading.closest('.article-section')?.id || heading.id;
+            if (!id) return;
+
+            const text = heading.textContent.replace(/^\s*/, '').trim();
+            const li = document.createElement('li');
+            const a = document.createElement('a');
+            a.href = `#${id}`;
+            a.className = 'toc-link';
+            a.textContent = text.length > 35 ? text.substring(0, 35) + '...' : text;
+            a.setAttribute('data-target', id);
+            li.appendChild(a);
+            tocList.appendChild(li);
+        });
+    };
+    buildTOC();
+
+    // Show/hide TOC sidebar based on scroll position
+    const handleTOCVisibility = () => {
+        if (window.scrollY > 500 && window.innerWidth > 1024) {
+            tocSidebar.classList.add('visible');
+        } else {
+            tocSidebar.classList.remove('visible');
+        }
+    };
+
+    // Highlight active TOC item
+    const tocLinks = document.querySelectorAll('.toc-link');
+
+    const updateActiveTOC = () => {
+        const scrollPos = window.scrollY + 150;
+
+        let activeId = '';
+        sections.forEach(section => {
+            const top = section.offsetTop;
+            const height = section.offsetHeight;
+            const id = section.getAttribute('id');
+
+            if (scrollPos >= top && scrollPos < top + height) {
+                activeId = id;
+            }
+        });
+
+        tocLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('data-target') === activeId) {
+                link.classList.add('active');
+            }
+        });
+    };
+
+
+    // ========== SCROLL REVEAL ANIMATIONS ==========
+    const scrollRevealElements = document.querySelectorAll('.scroll-reveal');
+
+    const revealOnScroll = () => {
+        const windowHeight = window.innerHeight;
+        const revealPoint = 120;
+
+        scrollRevealElements.forEach(el => {
+            const elementTop = el.getBoundingClientRect().top;
+
+            if (elementTop < windowHeight - revealPoint) {
+                el.classList.add('revealed');
+            }
+        });
+    };
+
+
+    // ========== BACK TO TOP BUTTON ==========
+    const backToTop = document.getElementById('backToTop');
+
+    const handleBackToTop = () => {
+        if (window.scrollY > 600) {
+            backToTop.classList.add('visible');
+        } else {
+            backToTop.classList.remove('visible');
+        }
+    };
+
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+
+
+    // ========== MOUSE GLOW EFFECT ==========
+    const mouseGlow = document.getElementById('mouseGlow');
+    let glowActive = false;
+
+    document.addEventListener('mousemove', (e) => {
+        if (!glowActive) {
+            mouseGlow.classList.add('active');
+            glowActive = true;
+        }
+        mouseGlow.style.left = `${e.clientX}px`;
+        mouseGlow.style.top = `${e.clientY}px`;
+    });
+
+    document.addEventListener('mouseleave', () => {
+        mouseGlow.classList.remove('active');
+        glowActive = false;
+    });
+
+
+    // ========== FLOATING GOLDEN PARTICLES ==========
+    const canvas = document.getElementById('particlesCanvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    let animationId;
+
+    const resizeCanvas = () => {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+    };
+
+    class Particle {
+        constructor() {
+            this.reset();
+        }
+
+        reset() {
+            this.x = Math.random() * canvas.width;
+            this.y = Math.random() * canvas.height;
+            this.size = Math.random() * 2 + 0.5;
+            this.speedX = (Math.random() - 0.5) * 0.3;
+            this.speedY = (Math.random() - 0.5) * 0.3 - 0.15;
+            this.opacity = Math.random() * 0.5 + 0.1;
+            this.fadeSpeed = Math.random() * 0.003 + 0.001;
+            this.growing = Math.random() > 0.5;
+            // Gold color variations
+            const goldVariants = [
+                '212, 175, 55',
+                '255, 215, 0',
+                '218, 185, 75',
+                '200, 160, 40'
+            ];
+            this.color = goldVariants[Math.floor(Math.random() * goldVariants.length)];
+        }
+
+        update() {
+            this.x += this.speedX;
+            this.y += this.speedY;
+
+            // Fade in/out
+            if (this.growing) {
+                this.opacity += this.fadeSpeed;
+                if (this.opacity >= 0.6) this.growing = false;
+            } else {
+                this.opacity -= this.fadeSpeed;
+                if (this.opacity <= 0.05) this.reset();
+            }
+
+            // Wrap around screen
+            if (this.x < -10) this.x = canvas.width + 10;
+            if (this.x > canvas.width + 10) this.x = -10;
+            if (this.y < -10) this.y = canvas.height + 10;
+            if (this.y > canvas.height + 10) this.y = -10;
+        }
+
+        draw() {
+            ctx.beginPath();
+            ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${this.color}, ${this.opacity})`;
+            ctx.fill();
+
+            // Glow effect for larger particles
+            if (this.size > 1.2) {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size * 3, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(${this.color}, ${this.opacity * 0.15})`;
+                ctx.fill();
+            }
+        }
+    }
+
+    const initParticles = () => {
+        // Adjust particle count based on screen size for performance
+        const count = window.innerWidth < 768 ? 30 : 60;
+        particles = [];
+        for (let i = 0; i < count; i++) {
+            particles.push(new Particle());
+        }
+    };
+
+    const animateParticles = () => {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        particles.forEach(particle => {
+            particle.update();
+            particle.draw();
+        });
+
+        animationId = requestAnimationFrame(animateParticles);
+    };
+
+    // Check for reduced motion preference
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    resizeCanvas();
+    if (!prefersReducedMotion) {
+        initParticles();
+        animateParticles();
+    }
+
+    window.addEventListener('resize', () => {
+        resizeCanvas();
+        if (!prefersReducedMotion) {
+            // Reinit with appropriate count for new screen size
+            cancelAnimationFrame(animationId);
+            initParticles();
+            animateParticles();
+        }
+    });
+
+
+    // ========== COMBINED SCROLL HANDLER (Throttled with rAF) ==========
+    let ticking = false;
+
+    const onScroll = () => {
+        if (!ticking) {
+            requestAnimationFrame(() => {
+                updateProgressBar();
+                handleNavbarScroll();
+                updateActiveNav();
+                handleTOCVisibility();
+                updateActiveTOC();
+                handleBackToTop();
+                revealOnScroll();
+                ticking = false;
+            });
+            ticking = true;
+        }
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    // Initial calls
+    onScroll();
+    revealOnScroll();
+
+
+    // ========== SMOOTH SCROLL FOR ANCHOR LINKS ==========
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            const targetEl = document.querySelector(targetId);
+
+            if (targetEl) {
+                const offsetTop = targetEl.offsetTop - 80;
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+
+    // ========== BUTTON RIPPLE EFFECT ==========
+    document.querySelectorAll('.back-to-top').forEach(button => {
+        button.addEventListener('click', function (e) {
+            const ripple = document.createElement('span');
+            const rect = this.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height);
+            const x = e.clientX - rect.left - size / 2;
+            const y = e.clientY - rect.top - size / 2;
+
+            ripple.style.cssText = `
+                position: absolute;
+                width: ${size}px;
+                height: ${size}px;
+                left: ${x}px;
+                top: ${y}px;
+                background: rgba(5, 5, 5, 0.3);
+                border-radius: 50%;
+                transform: scale(0);
+                animation: rippleEffect 0.6s ease-out;
+                pointer-events: none;
+            `;
+
+            this.style.position = 'relative';
+            this.style.overflow = 'hidden';
+            this.appendChild(ripple);
+
+            setTimeout(() => ripple.remove(), 600);
+        });
+    });
+
+    // Add ripple keyframes dynamically
+    const rippleStyle = document.createElement('style');
+    rippleStyle.textContent = `
+        @keyframes rippleEffect {
+            to {
+                transform: scale(4);
+                opacity: 0;
+            }
+        }
+    `;
+    document.head.appendChild(rippleStyle);
+
+});
+    </script>
+
+</body>
+</html>
